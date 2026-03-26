@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Spark Agency</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+
+    .btn-custom {
+      margin: 10px;
+    }
+      .portfolio-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+  }
+
+  .portfolio-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .portfolio-card:hover img {
+    transform: scale(1.1);
+  }
+
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+  }
+    .team-card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  .team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  }
+
+  .portfolio-card:hover .overlay {
+    opacity: 1;
+  }
+
+  .overlay h5 {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  .overlay p {
+    font-size: 14px;
+  }
+
+    /* Glow Effect */
+  .navbar .nav-link {
+    position: relative;
+    transition: 0.3s;
+  }
+
+  .navbar .nav-link:hover {
+    color: #0d6efd !important;
+    text-shadow: 0 0 8px rgba(13, 110, 253, 0.8);
+  }
+
+  /* Active link glow */
+  .navbar .nav-link.active {
+    color: #0d6efd !important;
+    text-shadow: 0 0 10px rgba(13, 110, 253, 1);
+  }
+  </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="50">
+
+    <!-- Navbar -->
+<nav id="mainNavbar" class="navbar navbar-expand-lg py-4 navbar-dark bg-dark sticky-top shadow-sm">
+  <div class="container">
+
+    <!-- Brand -->
+    <a class="navbar-brand fw-bold" href="#">Creative Spark</a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+
+        <li class="nav-item">
+          <a class="nav-link active" href="#home">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#services">Services</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#portfolio">Portfolio</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#team">Team</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+
+
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container">
+      
+      <!-- Company Name -->
+      <h1 class="display-4 fw-bold">Creative Spark Agency</h1>
+      
+      <!-- Tagline -->
+      <p class="lead mb-4">Igniting Ideas. Designing the Future.</p>
+
+      <!-- Hero Message -->
+      <p class="mb-5">
+        At Creative Spark Agency, we turn ideas into powerful digital experiences.
+        Our team combines creativity, technology, and strategy to build brands that stand out in today’s competitive digital world.
+        Whether you are a startup or an established company, we help you create meaningful connections with your audience through modern design and innovative solutions.
+      </p>
+
+      <!-- Buttons -->
+      <a href="#" class="btn btn-primary btn-lg btn-custom">Our Services</a>
+      <a href="#" class="btn btn-outline-light btn-lg btn-custom">Contact Us</a>
+
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+<section id="about" style="background-color: #F0F8FF; padding: 60px 0;">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">About Creative Spark</h2>
+      <p class="text-muted">Who we are and what we stand for</p>
+    </div>
+
+    <div class="row align-items-center">
+      
+      <!-- Company Story -->
+      <div class="col-md-6 mb-4">
+        <h4 class="fw-semibold">Our Story</h4>
+        <p>
+          Creative Spark Agency was founded with a simple goal — to help businesses grow through
+          creativity and technology. What started as a small team of passionate designers and developers
+          has grown into a full-service digital agency delivering innovative solutions to clients around the world.
+        </p>
+        <p>
+          We believe that every brand has a unique story to tell. Our job is to bring that story to life
+          through creative design, strategic thinking, and cutting-edge technology.
+        </p>
+      </div>
+
+      <!-- Mission & Vision -->
+      <div class="col-md-6">
+        
+        <div class="mb-4 p-4 bg-white shadow-sm rounded">
+          <h5 class="fw-bold">Our Mission</h5>
+          <p class="mb-0">
+            Our mission is to empower businesses with creative digital solutions that drive growth,
+            improve customer engagement, and create lasting impact.
+          </p>
+        </div>
+
+        <div class="p-4 bg-white shadow-sm rounded">
+          <h5 class="fw-bold">Our Vision</h5>
+          <p class="mb-0">
+            Our vision is to become a leading creative digital agency known for transforming ideas
+            into successful brands and digital experiences.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Services Section -->
+<section id="services" style="background-color: #ffffff; padding: 60px 0;">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Our Services</h2>
+      <p class="text-muted">
+        We offer a wide range of digital services designed to help businesses succeed in the online world.
+        Our team combines creativity and technical expertise to deliver solutions that are both beautiful and functional.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Service 1 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="text-center p-4 shadow-sm rounded h-100">
+          <i class="bi bi-laptop display-5 text-primary mb-3"></i>
+          <h5 class="fw-bold">Web Design</h5>
+          <p>
+            We design modern, responsive, and user-friendly websites that help businesses build a strong online presence.
+            Our websites are optimized for performance, usability, and mobile devices.
+          </p>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="text-center p-4 shadow-sm rounded h-100">
+          <i class="bi bi-palette display-5 text-primary mb-3"></i>
+          <h5 class="fw-bold">Branding & Identity</h5>
+          <p>
+            A strong brand identity helps businesses stand out. We create memorable logos, brand colors,
+            typography, and visual identities that represent your business effectively.
+          </p>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="text-center p-4 shadow-sm rounded h-100">
+          <i class="bi bi-megaphone display-5 text-primary mb-3"></i>
+          <h5 class="fw-bold">Digital Marketing</h5>
+          <p>
+            Our digital marketing strategies help businesses reach the right audience through search engines,
+            social media, and online advertising campaigns.
+          </p>
+        </div>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="text-center p-4 shadow-sm rounded h-100">
+          <i class="bi bi-graph-up-arrow display-5 text-primary mb-3"></i>
+          <h5 class="fw-bold">SEO Optimization</h5>
+          <p>
+            We improve your website's visibility on search engines so potential customers can easily find
+            your business online.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio Section -->
+<section id="portfolio" style="padding: 60px 0; background-color: #f8f9fa;">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Our Recent Work</h2>
+      <p class="text-muted">
+        Over the years, we have worked with startups, businesses, and organizations to create powerful
+        digital products. Here are some of the projects we are proud of.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Project 1 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="portfolio-card">
+          <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f" class="img-fluid" alt="E-commerce">
+          <div class="overlay">
+            <h5>E-Commerce Website</h5>
+            <p>
+              A modern online store designed for a fashion brand to sell products globally with a smooth shopping experience.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="portfolio-card">
+          <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4" class="img-fluid" alt="Corporate">
+          <div class="overlay">
+            <h5>Corporate Website</h5>
+            <p>
+              A professional website for a consulting company that improved their online visibility and customer engagement.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="portfolio-card">
+          <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f" class="img-fluid" alt="Mobile App">
+          <div class="overlay">
+            <h5>Mobile App Design</h5>
+            <p>
+              A clean and intuitive mobile application interface designed for a fitness startup.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="portfolio-card">
+          <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" class="img-fluid" alt="Branding">
+          <div class="overlay">
+            <h5>Branding Project</h5>
+            <p>
+              A complete branding package including logo, business cards, and marketing materials for a new restaurant.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Team Section -->
+<section id="team" style="padding: 60px 0; background-color: #ffffff;">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Meet Our Creative Team</h2>
+      <p class="text-muted">
+        Our team is made up of talented designers, developers, and marketers who are passionate about
+        creating impactful digital solutions.
+      </p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+
+      <!-- Team Member 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="team-card text-center p-4 shadow-sm rounded">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" class="rounded-circle mb-3" width="120" height="120" alt="Sarah">
+          <h5 class="fw-bold">Sarah Johnson</h5>
+          <p class="text-primary">Creative Director</p>
+          <p>
+            Sarah leads the creative vision of the agency and ensures every project reflects innovation,
+            quality, and creativity.
+          </p>
+        </div>
+      </div>
+
+      <!-- Team Member 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="team-card text-center p-4 shadow-sm rounded">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" class="rounded-circle mb-3" width="120" height="120" alt="David">
+          <h5 class="fw-bold">David Williams</h5>
+          <p class="text-primary">Lead Web Developer</p>
+          <p>
+            David specializes in building responsive and high-performance websites using modern web technologies.
+          </p>
+        </div>
+      </div>
+
+      <!-- Team Member 3 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="team-card text-center p-4 shadow-sm rounded">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" class="rounded-circle mb-3" width="120" height="120" alt="Emily">
+          <h5 class="fw-bold">Emily Brown</h5>
+          <p class="text-primary">Digital Marketing Specialist</p>
+          <p>
+            Emily helps businesses grow their online presence through smart marketing strategies and data-driven campaigns.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" style="background-color: #F0F8FF; padding: 60px 0;">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Get In Touch</h2>
+      <p class="text-muted">
+        We would love to hear about your project and help bring your ideas to life. 
+        Contact us today and let’s build something amazing together.
+      </p>
+    </div>
+
+    <!-- Flexbox Layout -->
+    <div class="d-flex flex-column flex-lg-row gap-4">
+
+      <!-- Contact Info -->
+      <div class="flex-fill p-4 bg-white rounded shadow-sm">
+        <h5 class="fw-bold mb-4">Contact Information</h5>
+
+        <p><strong>Email:</strong><br> info@creativespark.com</p>
+        <p><strong>Phone:</strong><br> +256 700 123 456</p>
+        <p>
+          <strong>Office Address:</strong><br>
+          Creative Spark Agency<br>
+          Kampala, Uganda
+        </p>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="flex-fill p-4 bg-white rounded shadow-sm">
+        <h5 class="fw-bold mb-4">Send a Message</h5>
+
+        <form>
+          <!-- Full Name -->
+          <div class="mb-3">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control" placeholder="Enter your full name">
+          </div>
+
+          <!-- Email -->
+          <div class="mb-3">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-control" placeholder="Enter your email">
+          </div>
+
+          <!-- Subject -->
+          <div class="mb-3">
+            <label class="form-label">Subject</label>
+            <input type="text" class="form-control" placeholder="Enter subject">
+          </div>
+
+          <!-- Message -->
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="4" placeholder="Write your message"></textarea>
+          </div>
+
+          <!-- Button -->
+          <button type="submit" class="btn btn-primary w-100">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Footer Section -->
+<footer style="background-color: #212529; color: #ffffff; padding: 40px 0;">
+  <div class="container">
+
+    <div class="row text-center text-md-start">
+
+      <!-- Footer Message -->
+      <div class="col-md-4 mb-3">
+        <h5 class="fw-bold">Creative Spark Agency</h5>
+        <p class="small">
+          © 2026 Creative Spark Agency. All Rights Reserved.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-3">
+        <h6 class="fw-bold">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Services</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Portfolio</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-md-4 mb-3 text-md-end">
+        <h6 class="fw-bold">Follow Us</h6>
+        <a href="#" class="text-white me-3 fs-5"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white me-3 fs-5"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white me-3 fs-5"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="text-white fs-5"><i class="bi bi-linkedin"></i></a>
+      </div>
+
+    </div>
+
+    <hr class="border-light">
+
+    <div class="text-center small">
+     &copy; copyright | Designed by Creative Spark Agency
+    </div>
+
+  </div>
+</footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
